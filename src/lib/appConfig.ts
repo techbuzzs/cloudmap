@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
+  APP_ID: "62",
+  APP_SLUG: "cloudmap",
+  APP_NAME: "GCP ↔ AWS ↔ Azure Cloud Map",
+  APP_SHORT_NAME: "CloudMap",
+  APP_TAGLINE: "Instant searchable service mapping, architectural nuances, and migration notes across Google Cloud, AWS, and Azure.",
+  CATEGORY: "study",
   DEFAULT_THEME: "paper-light" as Theme,
 };

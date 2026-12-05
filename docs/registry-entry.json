@@ -1,0 +1,21 @@
+{
+  "id": "62",
+  "slug": "cloudmap",
+  "name": "GCP ↔ AWS ↔ Azure Cloud Map",
+  "tagline": "Instant searchable service mapping, architectural nuances, and migration notes across Google Cloud, AWS, and Azure.",
+  "category": "study",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://cloudmap.004044.xyz",
+  "secondaryUrl": "https://cloudmap.004044.xyz",
+  "related": [
+    "61",
+    "63",
+    "70"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
